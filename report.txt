@@ -1,5 +1,5 @@
 ============================================================
-REPORT  2026-12-01 04:45:39 UTC
+REPORT  2026-12-01 10:33:33 UTC
 
 [A_base]  entry $30K-60K | exit: sirf Mohit ke rules
   Band trades: 7  (jeete 7, haare 0)
@@ -34,7 +34,7 @@ REPORT  2026-12-01 04:45:39 UTC
 [S_snipe]  launch pe turant kharido | 2x pe aadha, 5x pe baaki (loser hold)
   Band trades: 0  | 2x pe aadha bika (abhi khule): 2
   Khule trades: 12  (abhi ki value $118.01)
-  Wallet: cash $9.99 + khule trades $88.02 = $98.01  (shuru $100) | paise khatam hone se skip: 155653
+  Wallet: cash $9.99 + khule trades $88.02 = $98.01  (shuru $100) | paise khatam hone se skip: 155672
 
 [F_guide]  entry $30K-60K + filter (5min: 8+ buy, buy ratio 0.6+; filter ne roka: 28333) | exit: TP +15% / SL -7%
   Band trades: 107  (jeete 51, haare 56)
@@ -46,6 +46,6 @@ REPORT  2026-12-01 04:45:39 UTC
   Khule trades: 14  (abhi ki value $6.13)
   Wallet: cash $6.25 + khule trades $6.13 = $12.38  (shuru $100) | paise khatam hone se skip: 18694
 
-Data: naye coins 156537 | inme se kitne pahunche -> 10K:10029 20K:5498 30K:4117 60K:2729 100K:2096
-      abhi dekh rahe coins 152 | DexScreener updates 23066530 (errors 54) | galat uchhal ignore 262 | SOL $73.56
+Data: naye coins 156556 | inme se kitne pahunche -> 10K:10029 20K:5498 30K:4117 60K:2729 100K:2096
+      abhi dekh rahe coins 78 | DexScreener updates 23067198 (errors 54) | galat uchhal ignore 0 | SOL $73.34
 ============================================================
