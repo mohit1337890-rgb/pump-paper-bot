@@ -1,5 +1,5 @@
 ============================================================
-REPORT  2026-12-12 15:25:04 UTC
+REPORT  2026-12-12 15:55:10 UTC
 
 [A_base]  entry $30K-60K | exit: sirf Mohit ke rules
   Band trades: 7  (jeete 7, haare 0)
@@ -19,22 +19,22 @@ REPORT  2026-12-12 15:25:04 UTC
 [B_base]  entry $15K-35K | exit: sirf Mohit ke rules
   Band trades: 3  (jeete 3, haare 0)
   Khule trades: 18  (abhi ki value $55.79)
-  Wallet: cash $-68.55 + khule trades $55.79 = $-12.76  (shuru $100) | paise khatam hone se skip: 127137
+  Wallet: cash $-68.55 + khule trades $55.79 = $-12.76  (shuru $100) | paise khatam hone se skip: 127161
 
 [B_sl40]  entry $15K-35K | exit: + 2x se pehle -40% pe becho
   Band trades: 17  (jeete 3, haare 14)
   Khule trades: 4  (abhi ki value $40.50)
-  Wallet: cash $-32.78 + khule trades $40.50 = $7.72  (shuru $100) | paise khatam hone se skip: 127137
+  Wallet: cash $-32.78 + khule trades $40.50 = $7.72  (shuru $100) | paise khatam hone se skip: 127161
 
 [B_t60]  entry $15K-35K | exit: + 60 min mein 2x nahi to becho
   Band trades: 30  (jeete 9, haare 21)
   Khule trades: 0  (abhi ki value $0.00)
-  Wallet: cash $4.64 + khule trades $0.00 = $4.64  (shuru $100) | paise khatam hone se skip: 126946
+  Wallet: cash $4.64 + khule trades $0.00 = $4.64  (shuru $100) | paise khatam hone se skip: 126970
 
 [S_snipe]  launch pe turant kharido | 2x pe aadha, 5x pe baaki (loser hold)
   Band trades: 0  | 2x pe aadha bika (abhi khule): 2
   Khule trades: 12  (abhi ki value $116.86)
-  Wallet: cash $9.99 + khule trades $86.87 = $96.86  (shuru $100) | paise khatam hone se skip: 218603
+  Wallet: cash $9.99 + khule trades $86.87 = $96.86  (shuru $100) | paise khatam hone se skip: 218762
 
 [F_guide]  entry $30K-60K + filter (5min: 8+ buy, buy ratio 0.6+; filter ne roka: 37241) | exit: TP +15% / SL -7%
   Band trades: 107  (jeete 51, haare 56)
@@ -46,6 +46,6 @@ REPORT  2026-12-12 15:25:04 UTC
   Khule trades: 14  (abhi ki value $6.02)
   Wallet: cash $6.25 + khule trades $6.02 = $12.27  (shuru $100) | paise khatam hone se skip: 25871
 
-Data: naye coins 219487 | inme se kitne pahunche -> 10K:12507 20K:6762 30K:5034 60K:3161 100K:2340
-      abhi dekh rahe coins 180 | DexScreener updates 30490286 (errors 423) | galat uchhal ignore 93 | SOL $57.97
+Data: naye coins 219646 | inme se kitne pahunche -> 10K:12512 20K:6764 30K:5034 60K:3162 100K:2340
+      abhi dekh rahe coins 197 | DexScreener updates 30506452 (errors 424) | galat uchhal ignore 117 | SOL $57.98
 ============================================================
